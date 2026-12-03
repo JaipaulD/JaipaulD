@@ -15,7 +15,7 @@ BCom student at UBC Sauder (Business Technology Management and Marketing, 2028).
 
 | Project | What it is | Links |
 |---|---|---|
-| **G'intern Spotlight** | **1st place**, GeoComply × UBC Product Management Club case competition. A recruiter tool that surfaces each applicant's strongest video answer and explains why. Built with a team in under 24 hours. | [Live demo](https://spotlight-geocomply.lovable.app) |
+| **G'intern Spotlight** | **1st place**, GeoComply × UBC Product Management Club case competition. A recruiter tool that surfaces each applicant's strongest video answer and explains why. Built with a team in under 24 hours. | [Live demo](https://spotlight-geocomply.lovable.app) · [Repo](https://github.com/JaipaulD/spotlight-geocomply) |
 | **Uber Split Fare** | **1st place**, UBC Product Management Club Product Teardown. Invite friends to split a fare before you request, with a max-charge preview. Includes the data model (ERD) and edge cases. | [Live demo](https://uber-ride-flow.lovable.app) · [Repo](https://github.com/JaipaulD/uber-ride-flow) |
 
 ### Tools

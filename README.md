@@ -1,6 +1,8 @@
 ## Jaipaul Dhaliwal
 
-BCom student at UBC Sauder (Business Technology Management and Marketing, 2028). I design AI agent workflows and working prototypes with Claude, Cursor and Lovable, then improve them based on how they fail in real use: what an agent should be allowed to change, what evidence sits behind its output, and which decisions stay with a person.
+BCom co-op student at UBC Sauder (Business Technology Management and Marketing, 2028). I design AI agent workflows and working prototypes with Claude, Cursor and Lovable, then improve them based on how they fail in real use: what an agent should be allowed to change, what evidence sits behind its output, and which decisions stay with a person.
+
+**Looking for:** a 2027 co-op term in product, AI or consulting, in Vancouver.
 
 ### AI workflows
 
